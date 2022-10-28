@@ -1,0 +1,3 @@
+- Non-standard sign convention for CG coefficients (due to real-valued spherical harmonics)
+- SU(2) CGs -> complex CGs, SO(3) CGs -> real CGs
+- Wigner-3J are the *same* as CGs
